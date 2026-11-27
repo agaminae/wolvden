@@ -38,7 +38,7 @@ body {
 body {
 	background: #efe3ce;
 	background-size: cover;
-	font-family: 'Josefin Sans', sans-serif;
+	font-family: 'Josefin Sans', sans-serif !important;
 	color: var(--text);}
 }
 

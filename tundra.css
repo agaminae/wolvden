@@ -816,7 +816,19 @@ hr {
 
 /* TWILL IMAGE */
 
-#dk-launch.dk-b-mark img {
+button#dk-launch.dk-c-br.dk-b-mark.dk-b-full {
     border: none !important;
+}
+
+*/ DECEMBER GIFTING */
+
+
+.bg-light {
+    background: var(--textb) !important;
+    color: var(--text) !important;
+}
+
+span.text-muted {
+    color: var(--text) !important;
 }
 	

@@ -814,6 +814,12 @@ hr {
     border: none !important;
 }
 
+/* SAVE CHANGES / PREVIEW DEN HTML BUTTON */
+
+button#btnSaveDisplay.btn.btn-success.btn, button#btnPreviewDisplay.btn.btn-info.btn {
+    font-size: 15px !important;
+}
+
 /* TWILL IMAGE */
 
 button#dk-launch.dk-c-br.dk-b-mark.dk-b-full {

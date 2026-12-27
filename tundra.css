@@ -26,7 +26,7 @@
 
 @media screen and (min-width: 601px){
 body {
-	background: url ('https://cdn.imgchest.com/files/da28f04fa626.png'), url('https://raw.githubusercontent.com/agaminae/wolvden/refs/heads/main/tundra_Canada_Manitoba_LaplandRosebayblur2_waifu2x_art_noise0_scale.png') center center fixed;
+	background: url ('https://cdn.imgchest.com/files/da28f04fa626.png') center center fixed, url('https://raw.githubusercontent.com/agaminae/wolvden/refs/heads/main/tundra_Canada_Manitoba_LaplandRosebayblur2_waifu2x_art_noise0_scale.png') center center fixed;
 	background-size: cover; 
 	font-family: 'Josefin Sans', sans-serif;
 	color: var(--text);}

@@ -240,7 +240,7 @@ h3 {
 
 /* BOOKMARK ARROWS */
 
-i.fa.fa-angle-right {
+i.fa.fa-angle-double-right.fa-lg {
     color: var(--text) !important;
 }
 
@@ -256,7 +256,7 @@ button.btn.btn-danger.mb-3 {
 /* CHAT TOGGLE */
 
 i.fa.fa-plus.fa-lg, i.fa.fa-lg.fa-minus {
-	color: var(--bg1) !important;
+	color: var(--text) !important;
 }
 
 /* PROGRESS BARS */
